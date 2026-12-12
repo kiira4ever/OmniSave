@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="omnisave_bg">#0B1020</color>
+    <color name="omnisave_surface">#111932</color>
+    <color name="omnisave_primary">#6366F1</color>
+    <color name="omnisave_accent">#06B6D4</color>
+    <color name="omnisave_text">#F1F5F9</color>
+</resources>

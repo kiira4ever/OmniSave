@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OmniSave" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/omnisave_bg</item>
+        <item name="android:statusBarColor">@color/omnisave_bg</item>
+        <item name="android:navigationBarColor">@color/omnisave_bg</item>
+        <item name="colorPrimary">@color/omnisave_primary</item>
+        <item name="colorAccent">@color/omnisave_accent</item>
+    </style>
+</resources>
